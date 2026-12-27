@@ -1,0 +1,13 @@
+row_no,venue,court,date,time,outcome,reason
+914,RAU,Badminton,19 Dec,6pm-7pm,UNKNOWN_PITCH,"unknown venue or court ""RAU"" / ""Badminton"""
+915,RAU,Cricket,31 Nov,6-7 pm,BAD_DATE,"cannot read the date ""31 Nov"""
+916,RAU,Cricket,23 Dec,6:30-7:30 pm,BAD_TIME,"cannot read the time ""6:30-7:30 pm"""
+919,PL,Terrace,19-12-26,19-20,NEEDS_PHONE,the phone number is blank
+927,VN,,19 Dec,6-7 pm,UNKNOWN_PITCH,"unknown venue or court ""VN"" / """""
+928,VN,Box 1,25/12/2026,11-12 am,BAD_TIME,"cannot read the time ""11-12 am"""
+931,VN,Box 1,27/12/2026,5-6 pm,NEEDS_PHONE,the phone number is not a valid mobile number
+932,VN,Box 2,12/19/2026,6-7 pm,BAD_DATE,"cannot read the date ""12/19/2026"""
+933,Bhawarkua,Box 1,19/12/2026,6-7 pm,UNKNOWN_PITCH,"unknown venue or court ""Bhawarkua"" / ""Box 1"""
+934,VN,Box 2,28/12/2026,5-9 pm,BAD_TIME,"cannot read the time ""5-9 pm"""
+940,RAU,Cricket,15 Feb,7pm-8pm,BAD_DATE,"cannot read the date ""15 Feb"""
+942,VN,Box 1,24/12/2026,6-7 pm,BAD_DATE,"cannot read the repeat ""every Thu till 31 Dec and"""

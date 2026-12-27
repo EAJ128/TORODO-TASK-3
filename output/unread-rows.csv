@@ -1,0 +1,27 @@
+row_no,venue,court,date,time,outcome,reason
+367,vijaynagar,Box-1,02/01/2027,7-6 pm,BAD_TIME,"cannot read the time ""7-6 pm"""
+381,Rau,5s,32/12/2026,5pm-6pm,BAD_DATE,"cannot read the date ""32/12/2026"""
+383,VN,,09/01/2027,5-6 pm,UNKNOWN_PITCH,"unknown venue or court ""VN"" / """""
+386,PL,Terrace,30 Feb,20-21,BAD_DATE,"cannot read the date ""30 Feb"""
+391,Vijay Nagar,box1,02/01/2027,8pm-10pm,NEEDS_PHONE,the phone number is blank
+399,VN,Cricket 2,15 Mar,09:00-10:00,BAD_DATE,"cannot read the date ""15 Mar"""
+403,RAU,Badminton,4 Jan,9pm-10pm,UNKNOWN_PITCH,"unknown venue or court ""RAU"" / ""Badminton"""
+424,Rau,Box,2-Jan-27,9pm-1am,BAD_TIME,"cannot read the time ""9pm-1am"""
+425,VN,Box 3,15/12/2026,12-1 pm,UNKNOWN_PITCH,"unknown venue or court ""VN"" / ""Box 3"""
+429,vijaynagar,Cricket 1,31/12/2026,7-8 am,NEEDS_PHONE,the phone number is not a valid mobile number
+433,Bhawarkua,Box 1,20/01/2027,06:00-07:00,UNKNOWN_PITCH,"unknown venue or court ""Bhawarkua"" / ""Box 1"""
+435,VN,Box-2,12/01/27,21:00-22:00,NEEDS_PHONE,the phone number is not a valid mobile number
+449,PL,rooftop,2026-12-16,07:00-08:00,NEEDS_PHONE,the phone number is not a valid mobile number
+452,RAU,cricket,30 Dec,9pm-10pm,NEEDS_PHONE,the phone number is not a valid mobile number
+454,vijaynagar,Box-1,28/12/2026,5-6 pm,NEEDS_PHONE,the phone number is blank
+456,Rau,Football,4-Jan-27,5-9 pm,BAD_TIME,"cannot read the time ""5-9 pm"""
+470,Palasia,,2027-01-07,evening,BAD_TIME,"cannot read the time ""evening"""
+476,Vijay Nagar,Cricket 1,09/01/2027,6:30-7:30 pm,BAD_TIME,"cannot read the time ""6:30-7:30 pm"""
+478,PL,Turf 2,2027-01-24,22-23,UNKNOWN_PITCH,"unknown venue or court ""PL"" / ""Turf 2"""
+489,Palasia,rooftop,02-01-27,18:15-19:15,BAD_TIME,"cannot read the time ""18:15-19:15"""
+501,PL,Terrace,12/28/2026,19-20,BAD_DATE,"cannot read the date ""12/28/2026"""
+509,Rau,cricket,9-Jan-27,7pm,NEEDS_PHONE,the phone number is not a valid mobile number
+517,PL,,Sat,18:00-19:00,BAD_DATE,"cannot read the date ""Sat"""
+518,VN,Box 2,10/01/2027,8am-9am,NEEDS_PHONE,the phone number is blank
+519,VN,Cricket 1,22/01/2027,11-12 am,BAD_TIME,"cannot read the time ""11-12 am"""
+522,RAU,Box,31/11/2026,6pm-7pm,BAD_DATE,"cannot read the date ""31/11/2026"""
